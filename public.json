@@ -1,11 +1,11 @@
 {
-  "version": "1.1.0",
-  "notes": "Goals with steps and milestones, checked after each memory pass. Koikatsu characters use extra outfit slots, and outfit-bound accessories keep their rules. Only Gemma 4 E4B or 12B are recommended. Full list on the release page.",
-  "pub_date": "2026-11-12T22:05:40Z",
+  "version": "1.1.1",
+  "notes": "Fixes speaking aloud with the text encoder on the GPU on cards under 16 GB (No module named 'bitsandbytes'). Kehai adds the missing package to your voice install the next time voice starts.",
+  "pub_date": "2026-12-05T17:53:54Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdWwvck9IeDU0OXZ4MFZGNE10cU1rMFNBTGJiMllyUHZvZy9qcVhqNUhGbTM1NHdNc3c2eUJsNUxwd2hRL2NGc0JqbUtaVFh2bzJpcEhWYjJ1d2NSVUVGQWl6ZmZpWWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NTIxMTMyCWZpbGU6S2VoYWkgQ29tcGFuaW9uc18xLjEuMF94NjQtc2V0dXAuZXhlCmFJblA1U0pVYjlQQVJCV0RCT1NWOFZBMTZtRE8vKzRkckw4cVUrUGVOQTgxekNoUEUwOEF6RWoxU3gvb05pVFhVdVdnWWxjUll2ekpuMDJLM3RsekR3PT0K",
-      "url": "https://github.com/WrenLoft/kehai-releases/releases/download/1.1.0/KehaiCompanions_1.1.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdWwvck9IeDU0OWhhTzFFd2p3VzQvbTg3elFOcW1lTFF3L0hHdkUrdWZ6cnA4Ti8wY3lwTExrcGFaRDZUVDRqbDNSVDVPV1pvSjk3a2lCRGNOQzRyRENhaVQxNzRUWVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDkzMjIyCWZpbGU6S2VoYWkgQ29tcGFuaW9uc18xLjEuMV94NjQtc2V0dXAuZXhlClRteW1Pa0FlNDZMTElmN2RtSzUwdnZaNTY4ZTE3bFBwVUZiV2JBNjZuUnVFVFl0RWVYdFpWT01Nazgxc1pSazk3bVcxcHVFaGlWK3pIcU1IWTlySERBPT0K",
+      "url": "https://github.com/WrenLoft/kehai-releases/releases/download/1.1.1/KehaiCompanions_1.1.1_x64-setup.exe"
     }
   }
 }
