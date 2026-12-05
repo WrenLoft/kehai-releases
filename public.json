@@ -1,11 +1,11 @@
 {
-  "version": "1.1.2",
-  "notes": "A small wording fix in one of the instructions Kehai gives the language model.",
-  "pub_date": "2026-12-05T19:25:59Z",
+  "version": "1.1.4",
+  "notes": "Kehai Companions 1.1.4",
+  "pub_date": "2026-12-05T20:17:08Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdWwvck9IeDU0OWdlRGVQcmRCWHFqNEduOG4vR1dFS09jcEd2R2w4TDIyWTI2aW1kUm9NUUZJK2RMT2gvSmFBVUR3ckRVSVY4aEJvR2puM2ZSSzhVNEJsODJ4dGY1TUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDk4NzQyCWZpbGU6S2VoYWkgQ29tcGFuaW9uc18xLjEuMl94NjQtc2V0dXAuZXhlCjdqQ2ZldWl5aG1WUGRZSnJOaGdWYUJtbkZrTHF1dC96V1NvSDF5ZVFmTlpWMUxNdFovNGtsVUZ2S01LZlBOSXdHZ21iT08reGV1TmQyUDhxUHZpMEFBPT0K",
-      "url": "https://github.com/WrenLoft/kehai-releases/releases/download/1.1.2/KehaiCompanions_1.1.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdWwvck9IeDU0OWhjQW9yalpQZ0NESm9DY2ovb2NISkg5Z3BEaUlaZ2xFbHpjRS9aM0trc3lXd3IvMGRqWmhSZ2NOUWtEaGtkNWxRazgvb0IxVUw0elF6MzFUcWxXNEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTAxODI3CWZpbGU6S2VoYWkgQ29tcGFuaW9uc18xLjEuNF94NjQtc2V0dXAuZXhlCis3dkd3akwzbE5KNDFaNGxsNDFRUnhLdCtST3ZBSEtGMkpMS21NTkdNT2FUVU1qbGl5cDFCT21peHJLZnRsQXlhNjhKZi83bVo5VGlJL1draUU2WkNBPT0K",
+      "url": "https://github.com/WrenLoft/kehai-releases/releases/download/1.1.4/KehaiCompanions_1.1.4_x64-setup.exe"
     }
   }
 }
